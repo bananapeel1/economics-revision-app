@@ -1,0 +1,91 @@
+export const sections = [
+  {
+    id: 'introductory-concepts',
+    unit: 1,
+    number: '1.3.1',
+    title: 'Introductory Concepts',
+    shortTitle: 'Intro Concepts',
+  },
+  {
+    id: 'consumer-behaviour-demand',
+    unit: 1,
+    number: '1.3.2',
+    title: 'Consumer Behaviour & Demand',
+    shortTitle: 'Demand',
+  },
+  {
+    id: 'supply',
+    unit: 1,
+    number: '1.3.3',
+    title: 'Supply',
+    shortTitle: 'Supply',
+  },
+  {
+    id: 'price-determination',
+    unit: 1,
+    number: '1.3.4',
+    title: 'Price Determination',
+    shortTitle: 'Price Determination',
+  },
+  {
+    id: 'market-failure',
+    unit: 1,
+    number: '1.3.5',
+    title: 'Market Failure',
+    shortTitle: 'Market Failure',
+  },
+  {
+    id: 'government-intervention',
+    unit: 1,
+    number: '1.3.6',
+    title: 'Government Intervention',
+    shortTitle: 'Gov. Intervention',
+  },
+  {
+    id: 'measures-economic-performance',
+    unit: 2,
+    number: '2.3.1',
+    title: 'Measures of Economic Performance',
+    shortTitle: 'Econ. Performance',
+  },
+  {
+    id: 'aggregate-demand',
+    unit: 2,
+    number: '2.3.2',
+    title: 'Aggregate Demand',
+    shortTitle: 'Aggregate Demand',
+  },
+  {
+    id: 'aggregate-supply',
+    unit: 2,
+    number: '2.3.3',
+    title: 'Aggregate Supply',
+    shortTitle: 'Aggregate Supply',
+  },
+  {
+    id: 'national-income',
+    unit: 2,
+    number: '2.3.4',
+    title: 'National Income',
+    shortTitle: 'National Income',
+  },
+  {
+    id: 'economic-growth',
+    unit: 2,
+    number: '2.3.5',
+    title: 'Economic Growth',
+    shortTitle: 'Econ. Growth',
+  },
+  {
+    id: 'macroeconomic-objectives-policies',
+    unit: 2,
+    number: '2.3.6',
+    title: 'Macroeconomic Objectives & Policies',
+    shortTitle: 'Macro Policies',
+  },
+];
+
+export const units = [
+  { number: 1, title: 'Markets in Action', code: 'WEC11' },
+  { number: 2, title: 'Macroeconomic Performance & Policy', code: 'WEC12' },
+];
